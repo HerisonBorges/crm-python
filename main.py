@@ -1,8 +1,8 @@
-from repositories.cliente_repository import ClienteRepository
+from repositories.cliente_sqlite_repository import ClienteSQLiteRepository
 from services.cliente_service import ClienteService
 
 
-repository = ClienteRepository()
+repository = ClienteSQLiteRepository()
 service = ClienteService(repository)
 
 while True:

@@ -18,13 +18,7 @@ class ClienteService:
         return self.repository.listar()
 
     def atualizar_status(self, indice, novo_status):
-        clientes = self.repository.listar()
-        
-        if 0 <= indice < len(clientes):
-            clientes[indice].status = novo_status
-            return True
-        else:
-            return False
+        return self.repository.atualizar_status(indice, novo_status)
 
     def excluir_cliente(self, indice):
         return self.repository.remover(indice)
